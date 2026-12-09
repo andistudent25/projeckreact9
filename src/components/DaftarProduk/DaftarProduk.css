@@ -1,0 +1,21 @@
+.daftar {
+  display: grid;
+  gap: var(--space-4);
+  /* Mobile-first: 1 kolom */
+  grid-template-columns: 1fr;
+  margin-block: var(--space-4) var(--space-6);
+}
+
+/* Tablet: 2 kolom */
+@media (min-width: 560px) {
+  .daftar { grid-template-columns: repeat(2, 1fr); }
+}
+
+/* Desktop: auto-fit */
+@media (min-width: 960px) {
+  .daftar { grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); }
+}
+
+.daftar__item {
+  animation: fadeUp 320ms ease both;
+}
