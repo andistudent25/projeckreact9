@@ -6,7 +6,7 @@ function Header({ title, subtitle, jumlahProduk }) {
       <div className="header__inner container">
         <div className="header__brand">
           <div className="header__logo" aria-hidden="true">M9</div>
-          <div>
+          <div className="header__text">
             <h1 className="header__title">{title}</h1>
             <p className="header__subtitle">{subtitle}</p>
           </div>

@@ -11,7 +11,8 @@
   display: flex;
   align-items: center;
   justify-content: space-between;
-  gap: var(--space-3);
+  flex-wrap: wrap;         /* badge turun ke baris baru saat sempit */
+  gap: var(--space-2) var(--space-3);
   min-height: var(--header-h);
   padding-block: var(--space-2);
 }
@@ -36,13 +37,15 @@
   letter-spacing: 0.5px;
 }
 
+.header__text {
+  min-width: 0;            /* wrapper teks boleh menyusut, tidak menimpa badge */
+}
+
 .header__title {
   margin: 0;
   font-size: clamp(1rem, 2.5vw, 1.25rem);
   line-height: 1.2;
-  white-space: nowrap;
-  overflow: hidden;
-  text-overflow: ellipsis;
+  overflow-wrap: anywhere; /* judul turun baris, tidak dipotong */
 }
 
 .header__subtitle {

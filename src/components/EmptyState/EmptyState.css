@@ -29,6 +29,7 @@
 }
 
 .empty__btn {
+  min-height: 44px;
   margin-top: var(--space-2);
   padding: var(--space-2) var(--space-4);
   border-radius: var(--radius-full);

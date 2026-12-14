@@ -2,7 +2,7 @@
   display: grid;
   gap: var(--space-4);
   /* Mobile-first: 1 kolom */
-  grid-template-columns: 1fr;
+  grid-template-columns: minmax(0, 1fr); /* kolom boleh menyusut, tidak melebar mengikuti isi */
   margin-block: var(--space-4) var(--space-6);
 }
 
